@@ -1,0 +1,8 @@
+flask
+requests
+beautifulsoup4
+pandas
+spacy
+matplotlib
+pytest
+pytest-cov
